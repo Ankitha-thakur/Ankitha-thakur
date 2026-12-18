@@ -28,8 +28,7 @@ I'm a passionate and motivated Java Developer who enjoys building applications, 
 # 🌐 My Portfolio
 
 Check out my personal portfolio:
-
-🚀 [Visit My Portfolio Repository](https://github.com/Ankitha-thakur/Portfolio/tree/main/portfolio)
+🌐 **Portfolio:** [Visit My Portfolio](https://ankithaprotfolio.netlify.app/)
 
 ---
 
